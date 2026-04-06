@@ -1,0 +1,7 @@
+Here’s a clean **6-line final description** you can paste into GitHub:
+A menu-driven Online Food Delivery System developed using the C programming language.
+The application allows users to browse food items, add them to a cart, and place orders through a command-line interface.
+It simulates real-world food ordering workflows similar to modern delivery platforms.
+The system uses file handling to store order details and ensure data persistence.
+It also generates bills and manages basic order processing efficiently.
+This project demonstrates core C concepts like structures, file handling, and control statements.
